@@ -1,0 +1,14 @@
+.container{
+    background-color: aqua;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.container1{
+    background-color: blueviolet;
+    padding: 40px;
+}
+.container2{
+    background-color: skyblue;
+    padding: 30px;
+}

@@ -1,0 +1,88 @@
+.task{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-evenly;
+    border: 3px solid red;
+    padding: 20px;
+}
+
+.twitter{
+    border: 2px solid black;
+    margin: 5px  ;
+    height: 500px;
+    align-content: center;
+    justify-content: center;
+    background-color: white;
+    padding-left: 25px;
+    padding-right: 25px;
+    
+}
+
+.instagram{
+    border: 2px solid rgba(218, 85, 103, 0.863);
+    margin: 5px;
+    height: 500px;
+    align-content: center;
+    justify-content: center;
+    background-color:  rgba(218, 85, 103, 0.863);
+    padding-left: 25px;
+    padding-right: 25px;
+
+}
+
+.youtube{
+    border: 2px solid black;
+    background-color: white;
+    margin: 5px  ;
+    height: 500px;
+    align-content: center;
+    justify-content: center;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.twit{
+    font-size: 50px;
+}
+
+.insta{
+    font-size: 50px;
+    color: white;
+}
+
+.you{
+    font-size: 50px;
+}
+
+.button1{
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    padding-left: 110px;
+    padding-right: 110px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+}
+
+.button2{
+    background-color:white;
+    border-radius: 20px;
+    color:palevioletred;
+    padding-left: 110px;
+    padding-right: 110px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+}
+
+.button3{
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    padding-left: 110px;
+    padding-right: 110px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+}

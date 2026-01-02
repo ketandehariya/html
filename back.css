@@ -1,0 +1,22 @@
+.back{
+    background-image: url(images.jpg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    align-items:center;
+}
+p{
+    color: yellow;
+    font-size: 40px;
+
+}
+h1{
+    font-size: 80px;
+    color: white;
+}
+button{
+    background-color: yellow;
+    padding: 10px;
+    border: none;
+}

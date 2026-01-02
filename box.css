@@ -1,0 +1,27 @@
+.container{
+    background-color: bisque;
+    margin-left: 25px;
+    border: 20px dotted blue;
+    border-radius: 50px;
+
+}
+
+.container2{
+    background-color: aqua;
+    margin-top: 40px;
+    margin-right: 25px;
+    border: 20px double blue;
+    border-radius: 50px;
+}
+
+.box{
+    background-color: yellow;
+    height: 400px;
+    width: 300px;
+    box-shadow: 4px 6px 8px 15px blue;
+}
+
+.parent{
+    display: flex;
+    justify-content: space-around;
+}

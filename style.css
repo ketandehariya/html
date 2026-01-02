@@ -1,0 +1,31 @@
+
+.main1{
+    
+    font-size: 50px;
+    color: blue;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: yellow;
+    text-decoration-style: solid;
+    
+
+}
+.main2{
+    background-color: blueviolet;
+
+}
+.heading{
+    font-style: italic;
+    word-spacing: 10px;
+    letter-spacing: 10px;
+
+}
+p{
+    line-height: 30px;
+    font-weight: bold;}
+
+    .heading3{
+        text-transform: capitalize;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-shadow: 10px 5px 10px blue;
+    }
